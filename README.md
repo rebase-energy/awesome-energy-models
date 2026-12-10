@@ -61,6 +61,7 @@ In alphabetical order.
 |`proloaf`|Probabilistic electricity load forecasting using recurrent neural networks.|🎬|📈|⚡|[[code]](https://github.com/sogno-platform/proloaf), [[pypi]](https://pypi.org/project/proloaf/)|
 |`pvlib`|Functions for simulating and forecasting photovoltaic energy systems.|📝|📈 🎮|☀️|[[code]](https://github.com/pvlib/pvlib-python), [[docs]](https://pvlib-python.readthedocs.io/en/stable/), [[pypi]](https://pypi.org/project/pvlib/)|
 |`pyCity`|Python package for data handling and scenario generation of city districts.|📝|🎮|🔋 🏠 ☀️ 🌬️|[[code]](https://github.com/RWTH-EBC/pyCity), [[pypi]](https://pypi.org/project/pycity-base/)|
+|`powercure-bess-benchmark`|Causal electricity spot price benchmark & exact HiGHS MILP BESS arbitrage solver (EPEX DE-LU, AEMO SA1).|🎬|📈 ⚙️|🔋 ⚡|[[code]](https://github.com/kidcrazequ/powercure-bess-benchmark), [[docs]](https://powercureapi.com/docs)|
 |`PYPOWER`|Power flow and Optimal Power Flow (OPF) solver. Port from MATPOWER to Python.|📝|🎮|⚡|[[code]](https://github.com/rwl/PYPOWER), [[docs]](https://rwl.github.io/PYPOWER/api/), [[pypi]](https://pypi.org/project/PYPOWER/)|
 |`pysam`|Python Wrapper for the System Advisor Model (SAM).|📝|🎮|🔋 🏠 ☀️ 🌬️|[[code]](https://github.com/NREL/pysam), [[docs]](https://nrel-pysam.readthedocs.io/en/main/), [[pypi]](https://pypi.org/project/pysam/)|
 |`TEASER`|Tool for Energy Analysis and Simulation for Efficient Retrofit.|📝|🎮|🏠|[[code]](https://github.com/RWTH-EBC/TEASER), [[pypi]](https://pypi.org/project/teaser/)|
