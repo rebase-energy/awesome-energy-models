@@ -152,6 +152,19 @@
   }
 },
   {
+  "name": "power-electronics-calculators",
+  "description": "Reference Python calculations for power converters, battery storage, PV strings, and thermal design.",
+  "code_type": ["library"],
+  "problem_type": ["planning"],
+  "model_type": ["simulation"],
+  "energy_assets": ["battery", "solar"],
+  "scale": ["asset"],
+  "links": {
+    "code": "https://github.com/mosser200/power-electronics-calculators",
+    "website": "https://yasser-engineering.com/tools/"
+  }
+},
+  {
   "name": "proloaf",
   "description": "Probabilistic electricity load forecasting using recurrent neural networks.",
   "code_type": ["library"],
