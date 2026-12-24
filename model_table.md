@@ -11,6 +11,7 @@
 |`OSESMO`|Calculate power flow of distribution grids.|📝|🎮|⚡|[[code]](https://github.com/RyanCMann/OSESMO/)|
 |`pandapipes`|Calculate fluid flow of pipe systems.|📝|🎮|♨️|[[code]](https://github.com/e2nIEE/pandapipes), [[docs]](https://pandapipes.readthedocs.io/en/latest/), [[pypi]](https://pypi.org/project/pandapipes/), [[website]](https://www.pandapipes.org/)|
 |`pandapower`|Calculate power flow of distribution grids.|📝|🎮|⚡|[[code]](https://github.com/e2nIEE/pandapower), [[docs]](https://pandapower.readthedocs.io/en/latest/), [[pypi]](https://pypi.org/project/pandapower/)|
+|`power-electronics-calculators`|Reference Python calculations for power converters, battery storage, PV strings, and thermal design.|📝|🎮|🔋 ☀️|[[code]](https://github.com/mosser200/power-electronics-calculators), [[website]](https://yasser-engineering.com/tools/)|
 |`proloaf`|Probabilistic electricity load forecasting using recurrent neural networks.|🎬|📈|⚡|[[code]](https://github.com/sogno-platform/proloaf), [[pypi]](https://pypi.org/project/proloaf/)|
 |`pvlib`|Functions for simulating and forecasting photovoltaic energy systems.|📝|📈 🎮|☀️|[[code]](https://github.com/pvlib/pvlib-python), [[docs]](https://pvlib-python.readthedocs.io/en/stable/), [[pypi]](https://pypi.org/project/pvlib/)|
 |`pyCity`|Python package for data handling and scenario generation of city districts.|📝|🎮|🔋 🏠 ☀️ 🌬️|[[code]](https://github.com/RWTH-EBC/pyCity), [[pypi]](https://pypi.org/project/pycity-base/)|
